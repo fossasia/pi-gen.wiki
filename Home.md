@@ -16,6 +16,8 @@ IMG_NAME=SUSIbian
 ```
 APT_PROXY=http://localhost:3142
 ```
+- Attach _ReSpeaker 2-Mics Pi HAT_ to your Raspberry Pi. Note that, because the ReSpeaker installation script will check for the presence of the card before installing driver, it is strongly recommended  to attach ReSpeaker card.
+
 - Run `sudo ./build.sh`
 
 The image, if built successfully, will be in `deploy` and _work/export-images_ subfolders.
